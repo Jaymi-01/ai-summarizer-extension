@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build && pnpm build:scripts",
-    "build:scripts": "node build-scripts.js",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build && pnpm build:scripts",
+    "build:scripts": "node init && node build-scripts.js",
     "vercel-build": "echo 'Skipping extension build on Vercel'",
     "lint": "eslint .",
     "preview": "vite preview"
